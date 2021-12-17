@@ -1,6 +1,3 @@
-Python Cheatsheet
-=================
-
 ## Types
 
 ### Basic types
